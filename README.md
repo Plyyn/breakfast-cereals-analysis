@@ -28,6 +28,10 @@ Open Food Facts.
 
 Выбранный источник будет использоваться на всех четырёх
 этапах индивидуального проекта.
+При получении пробного среза использовался
+собственный User-Agent с названием проекта и версией.
+На этапе ДЗ 2 он будет дополнен контактной информацией
+в соответствии с требованиями документации API.
 
 ## Используемые поля
 
@@ -121,18 +125,51 @@ https://opendatacommons.org/licenses/odbl/1-0/
 - requirements.txt — зависимости проекта.
 - .gitignore — исключения для Git.
 
+
 ## Воспроизведение результатов
 
-1. Создать виртуальное окружение Python.
-2. Установить зависимости: pip install -r requirements.txt
-3. Запустить Jupyter Notebook из корневой папки проекта.
-4. Открыть notebooks/00_source_probe.ipynb.
-5. Последовательно выполнить все ячейки.
+Версия Python: 3.12.3.
+
+Клонирование репозитория:
+
+```bash
+git clone https://github.com/Plyyn/breakfast-cereals-analysis.git
+cd breakfast-cereals-analysis
+```
+
+Создание виртуального окружения (macOS/Linux):
+
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
+```
+
+Установка зависимостей:
+
+```bash
+pip install -r requirements.txt
+```
+
+Запуск Jupyter Notebook:
+
+```bash
+jupyter notebook
+```
+
+Открыть notebooks/00_source_probe.ipynb
+и последовательно выполнить все ячейки.
+Пробный срез уже сохранён в data/raw/sample.json.
+
 
 ## План дальнейшей работы
 
 ДЗ 2 — разработка сборщика данных через API,
    получение 300 записей с использованием пагинации.
+
+## Использование ИИ
+
+ChatGPT использовался для консультаций по работе
+с Git и API.
 
 
 
